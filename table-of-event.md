@@ -1,4 +1,4 @@
-|events name|in-event|modified.when.by|only once|   
+|eventsname|inevent|modifiedwhenby|onlyonce|   
 |-----|----------|--|--|  
 |create| create group|6|yes| 
 
