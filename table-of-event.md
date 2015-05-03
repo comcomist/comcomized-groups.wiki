@@ -1,3 +1,3 @@
-|eventsname|inevent| 
-|-----|----------|
-|create| create group|
+|eventsname|inevent|onlyonce| 
+|-----|----------|---| 
+|create| create group|yes|
