@@ -1,6 +1,6 @@
 comcomized-groups
-|event|modification|
-----|---
+|event|modification| 
+----|--- 
 name|  in-event|  
 -----|----------| 
 create| group|
