@@ -1,6 +1,6 @@
 comcomized-groups
 
-name|  in-event|  
------|----------| 
-create| group|
+event's name|  in-event|modified (from} > (to)? when! by| only once|  
+-----|----------|--|--| 
+create| create group|...|yes|
 
