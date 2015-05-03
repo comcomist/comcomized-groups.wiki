@@ -1,6 +1,6 @@
-|events name|in event|modify only once|fromtoby| 
----|---|-------------|- 
-|create| create group|yes|12|
+|events name|in event|modify only once| 
+---|---|-------------- 
+|create| create group|yes12|
 
 99999
 |events name|in event|modify only once|from|to|by|when 
