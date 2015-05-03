@@ -1,5 +1,5 @@
 |events name|in event|modify only once|from|  
-|-----|----------|---|--|--| 
+|-----|----------|---|--| 
 |create| create group|yes|x| 
 
 99999
